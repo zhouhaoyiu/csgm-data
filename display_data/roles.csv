@@ -1,0 +1,10 @@
+fold,role,n,events,strong,events_strong,events_weak
+0,fit,13419,502,774,65,502
+0,calibration,3290,148,210,25,147
+0,evaluation,11117,494,898,83,494
+1,fit,11492,531,758,80,530
+1,calibration,3004,149,301,21,149
+1,evaluation,11176,479,881,68,479
+2,fit,10899,514,706,79,514
+2,calibration,4416,128,428,24,128
+2,evaluation,11300,465,861,75,464

@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+*.pyc
+/tables/
+/figures/*.pdf
+/figures/*.png
+/figures/*.json
+gmt.history
+gmt.conf
+
+/stations.csv
